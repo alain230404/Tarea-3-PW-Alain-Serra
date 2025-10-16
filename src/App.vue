@@ -75,4 +75,23 @@ export default {
     max-width: 550px;
   }
 }
+
+@media (max-width: 430px) {
+  #app-container {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    min-height: 100vh;
+    gap: 100px;
+  }
+  
+  #form-section {
+    width: 400px;
+  }
+  
+  #table-section {
+    margin-top: 0;
+    max-width: 400px;
+  }
+}
 </style>

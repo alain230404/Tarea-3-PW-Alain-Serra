@@ -65,13 +65,13 @@ export default {
     validarNombre() {
       const valor = this.nuevoEstudiante.nombre;
       if (!regex.test(valor)) {
-        this.errorNombre = 'El nombre solo puede contener letras y espacios';
+        this.errorNombre = 'En este campo solo se permiten letras';
         return;
       }
       
       const espacios = valor.match(/\s/g);
       if (espacios && espacios.length > 1) {
-        this.errorNombre = 'El nombre solo puede contener un espacio';
+        this.errorNombre = 'Este campo solo permite un espacio';
         return;
       }
       
@@ -81,13 +81,13 @@ export default {
     validarApellidos() {
       const valor = this.nuevoEstudiante.apellidos;
       if (!regex.test(valor)) {
-        this.errorApellidos = 'Los apellidos solo pueden contener letras y espacios';
+        this.errorApellidos = 'En este campo solo se permiten letras';
         return;
       }
       
       const espacios = valor.match(/\s/g);
       if (espacios && espacios.length > 1) {
-        this.errorApellidos = 'Los apellidos solo pueden contener un espacio';
+        this.errorApellidos = 'Este campo solo permite un espacio';
         return;
       }
       
@@ -104,7 +104,7 @@ export default {
       }
       
       if (valor.length !== 11 && valor.length > 0) {
-        this.errorCI = 'El CI debe tener exactamente 11 dígitos';
+        this.errorCI = 'El CI debe tener 11 dígitos';
         return;
       }
       
@@ -113,7 +113,7 @@ export default {
           estudiante => estudiante.ci === valor
         );
         if (ciExiste) {
-          this.errorCI = 'Este CI ya existe en la lista de estudiantes';
+          this.errorCI = 'CI ya existe en la lista de estudiantes';
           return;
         }
       }
@@ -156,7 +156,6 @@ label {
   display: flex;
   text-align: left;
   font-size: 1.0rem;
-  margin-left: -5px;
   margin-bottom: 10px;
   color: black;
 }
@@ -168,7 +167,6 @@ input[type="text"] {
   border-radius: 4px;
   font-size: 0.8rem;
   margin-bottom: 5px;
-  margin-left: -5px;
   transition: border-color 0.3s;
 }
 
@@ -265,6 +263,58 @@ input[type="text"].error {
   
   .submit-btn {
     padding: 14px;
+    font-size: 1rem;
+  }
+  
+  .error-message {
+    font-size: 0.8rem;
+    margin-top: 4px;
+  }
+}
+
+@media (max-width: 430px) {
+  #formRegistro {
+    padding: 0;
+  }
+  
+  h2 {
+    display: flex;
+    margin-left: 110px;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+  }
+  
+  label {
+    font-size: 0.95rem;
+    margin-bottom: 6px;
+  }
+  
+  input[type="text"] {
+    display: flex;
+    padding: 8px 10px;
+    font-size: 15px;
+    width: 70%;
+  }
+  
+  .checkbox-container {
+    margin-bottom: 20px;
+    gap: 10px;
+    padding: 8px 0;
+  }
+  
+  .checkbox-container label {
+    font-size: 0.95rem;
+  }
+  
+  .checkbox-container input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .submit-btn {
+    display: grid;
+    margin-left: 100px;
+    padding: 10px;
     font-size: 1rem;
   }
   

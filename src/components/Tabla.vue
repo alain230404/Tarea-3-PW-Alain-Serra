@@ -109,4 +109,34 @@ tr:hover {
     min-width: 60px;
   }
 }
+
+@media (max-width: 430px) {
+  .tabla-container {
+    margin-top: 15px;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+  }
+
+  table {
+    font-size: 0.75rem;
+    min-width: 400px;
+  }
+
+  th, td {
+    padding: 8px 10px;
+    min-width: 70px;
+  }
+
+  .newIng {
+    min-width: 70px;
+    padding: 8px 10px;
+  }
+
+  th {
+    font-size: 0.9rem;
+  }
+}
 </style>
