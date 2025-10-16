@@ -91,7 +91,7 @@ export default {
   
   #table-section {
     margin-top: 0;
-    max-width: 400px;
+    max-width: 385px;
   }
 }
 </style>

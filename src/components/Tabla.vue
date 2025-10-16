@@ -6,7 +6,7 @@
         <tr>
           <th> Nombre </th>
           <th> Apellidos </th>
-          <th> CI </th>
+          <th class="ci"> CI </th>
           <th class="newIng"> ¿Es nuevo ingreso? </th>
         </tr>
       </thead>
@@ -14,7 +14,7 @@
         <tr v-for="(estudiante, index) in estudiantes" :key="index">
           <td> {{ estudiante.nombre }} </td>
           <td> {{ estudiante.apellidos }} </td>
-          <td> {{ estudiante.ci }} </td>
+          <td class="ci"> {{ estudiante.ci }} </td>
           <td class="newIng"> {{ estudiante.nuevoIngreso ? 'Sí' : 'No' }} </td>
         </tr>
       </tbody>
@@ -122,16 +122,21 @@ tr:hover {
 
   table {
     font-size: 0.75rem;
-    min-width: 400px;
+    min-width: 385px;
   }
 
   th, td {
     padding: 8px 10px;
-    min-width: 70px;
+    min-width: 80px;
+  }
+
+  .ci {
+    min-width: 40px;
+    padding: 8px 10px;
   }
 
   .newIng {
-    min-width: 70px;
+    min-width: 35px;
     padding: 8px 10px;
   }
 

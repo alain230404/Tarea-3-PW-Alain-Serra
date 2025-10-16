@@ -285,15 +285,17 @@ input[type="text"].error {
   }
   
   label {
+    margin-left: 10px;
     font-size: 0.95rem;
     margin-bottom: 6px;
   }
   
   input[type="text"] {
     display: flex;
+    margin-left: 10px;
     padding: 8px 10px;
     font-size: 15px;
-    width: 70%;
+    width: 65%;
   }
   
   .checkbox-container {
