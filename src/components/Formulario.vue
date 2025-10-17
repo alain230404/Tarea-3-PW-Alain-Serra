@@ -145,10 +145,8 @@ export default {
 
 <style scoped>
 #formRegistro {
-  width: 200%;
-  max-width: 520px;
+  width: 100%;
   background: white;
-  padding: 20px;
   position: relative;
 }
 
@@ -226,24 +224,14 @@ input[type="text"].error {
   box-shadow: none;
 }
 
-@media (max-width: 600px) {
+@media only screen and (max-width: 767px) {
   #formRegistro {
-    padding: 0;
+    width: 100%;
   }
   
   h2 {
     font-size: 1.3rem;
     margin-bottom: 20px;
-  }
-  
-  label {
-    font-size: 0.95rem;
-    margin-bottom: 6px;
-  }
-  
-  input[type="text"] {
-    padding: 12px 14px;
-    font-size: 15px;
   }
   
   .checkbox-container {
@@ -272,7 +260,7 @@ input[type="text"].error {
   }
 }
 
-@media (max-width: 430px) {
+/*@media (max-width: 480px) {
   #formRegistro {
     padding: 0;
   }
@@ -324,5 +312,5 @@ input[type="text"].error {
     font-size: 0.8rem;
     margin-top: 4px;
   }
-}
+}*/
 </style>

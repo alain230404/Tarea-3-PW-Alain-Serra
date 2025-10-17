@@ -43,55 +43,38 @@ export default {
 
 <style scoped>
 #app-container {
+  padding: 20px;
   display: flex;
   flex-direction: row;
-  justify-content: center;
-  align-items: flex-start;
-  padding: 20px;
-  margin: 0 auto;
-  gap: 350px;
-  box-sizing: border-box;
+  justify-items: center;
+  gap: 50px;
 }
 
 #table-section {
-  margin-top: 40px;
+  width: calc(100%/2);
+  margin-top: 10px;
+  padding: 10px;
 }
 
-@media (max-width: 600px) {
+#form-section {
+  width: calc(100%/2);
+}
+
+@media only screen and (max-width: 767px) {
   #app-container {
     flex-direction: column;
     justify-content: flex-start;
     align-items: flex-start;
     min-height: 100vh;
-    gap: 100px;
   }
   
   #form-section {
-    width: 550px;
+    width: 100%;
   }
   
   #table-section {
     margin-top: 0;
-    max-width: 550px;
-  }
-}
-
-@media (max-width: 430px) {
-  #app-container {
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
-    min-height: 100vh;
-    gap: 100px;
-  }
-  
-  #form-section {
-    width: 400px;
-  }
-  
-  #table-section {
-    margin-top: 0;
-    max-width: 385px;
+    width: 100%;
   }
 }
 </style>

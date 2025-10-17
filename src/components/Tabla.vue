@@ -38,8 +38,10 @@ export default {
 .tabla-container {
   margin-top: 20px;
   width: 100%;
-  max-height: 425px;
+  max-height: 300px;
   overflow-y: auto;
+  overflow-x: auto;
+  scroll-behavior: smooth;
 }
 
 h2 {
@@ -58,14 +60,14 @@ th, td {
   padding: 12px;
   text-align: left;
   border-bottom: 1px solid #ddd;
-  min-width: 120px;
+  min-width: 20%;
 }
 
 .newIng {
   padding: 12px;
   text-align: left;
   border-bottom: 1px solid #ddd;
-  min-width: 200px;
+  min-width: 10%;
 }
 
 th {
@@ -73,74 +75,16 @@ th {
   font-weight: bold;
 }
 
-
 tr:hover {
   background-color: #f5f5f5;
 }
 
-@media (max-width: 600px) {
+@media only screen and (max-width: 767px) {
   .tabla-container {
-    max-width: 550px;
-    overflow-x: auto;
+    max-width: 100%;
   }
 
   table {
-    font-size: 0.9rem;
-  }
-
-  h2 {
-    font-size: 1.3rem;
-    margin-bottom: 15px;
-  }
-
-  th, td {
-    text-align: left;
-    border-bottom: 1px solid #ddd;
-    max-width: 135px;
-  }
-
-  th {
-    font-size: 1.0rem;
-  }
-
-  .newIng {
-    text-align: left;
-    border-bottom: 1px solid #ddd;
-    min-width: 60px;
-  }
-}
-
-@media (max-width: 430px) {
-  .tabla-container {
-    margin-top: 15px;
-  }
-
-  h2 {
-    font-size: 1.2rem;
-    margin-bottom: 15px;
-  }
-
-  table {
-    font-size: 0.75rem;
-    min-width: 385px;
-  }
-
-  th, td {
-    padding: 8px 10px;
-    min-width: 80px;
-  }
-
-  .ci {
-    min-width: 40px;
-    padding: 8px 10px;
-  }
-
-  .newIng {
-    min-width: 35px;
-    padding: 8px 10px;
-  }
-
-  th {
     font-size: 0.9rem;
   }
 }
