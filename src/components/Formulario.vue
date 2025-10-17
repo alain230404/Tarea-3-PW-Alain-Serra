@@ -219,7 +219,7 @@ input[type="text"].error {
 }
 
 .submit-btn:disabled {
-  background-color: blue;
+  background-color: rgba(4, 4, 175, 0.267);
   cursor: not-allowed;
   box-shadow: none;
 }
