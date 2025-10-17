@@ -47,7 +47,7 @@ export default {
   display: flex;
   flex-direction: row;
   justify-items: center;
-  gap: 50px;
+  gap: 35px;
 }
 
 #table-section {

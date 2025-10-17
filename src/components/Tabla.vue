@@ -84,6 +84,11 @@ tr:hover {
     max-width: 100%;
   }
 
+  h2 {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+  }
+
   table {
     font-size: 0.9rem;
   }
